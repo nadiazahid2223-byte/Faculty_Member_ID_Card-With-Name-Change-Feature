@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ID-Card</title>
+</head>
+<style>
+    body h1{
+        display: flex;
+        margin: auto;
+        align-items: center;
+        justify-content: center;
+        text-transform: capitalize;
+    }
+    .card{
+    border-radius: 7px;
+    margin: auto;
+    margin-top: 25px;
+    width: 35vw;
+    height: 80vh;
+    border: 5px solid #1b1b1b;
+    overflow: hidden; 
+    position: relative;
+}
+
+.upper{
+    background: #0D47A1;    
+    width: 35vw;
+    height: 20vh;
+}
+.upper p{
+    color: white;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    margin-left: 22%;
+    font-weight: bold;
+}
+
+.lower{
+    background: #71c4ff;     
+    width: 35vw;
+    height: 60vh;     
+}
+
+
+.card img{
+    position: absolute;
+    top: 20vh;              
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 10vw;
+    height: 20vh;
+    border-radius: 50%;
+    border: 5px solid rgb(0, 0, 0);
+    background: white;
+    object-fit: cover;
+}
+.lower h2{
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    padding: 60px;
+    margin-top: 20px;
+    margin-left: 25%;
+
+}
+.lower p{
+     margin: auto;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    margin-top: 20px;
+    margin-left: 32%;
+    font-weight: bold;
+}
+.lower button{
+    display: block;
+    margin: 30px auto;
+    background-color: #0D47A1;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+.lower button:hover{
+    background-color: #08306B;
+    transform: translateY(-2px);
+}
+
+.lower button:active{
+    transform: scale(0.97);
+}
+</style>
+<body>
+    <h1>Faculty Member ID Card</h1>
+    <div class="card">
+        <div class="upper">
+            <br><p>Jinnah University For Women</p>
+        </div>
+        <img src="https://png.pngtree.com/png-clipart/20250106/original/pngtree-professional-female-teacher-with-notebook-and-pen-png-image_18814556.png">
+        <div class="lower"><br>
+            <h2>TEACHER</h2>
+            <p id="name">Name : Nadia Zahid</p>
+            <p>Contact : 0345876210</p>
+            <p>ID no. : 23541</p>
+            <br>
+            <button onclick="changeName()">Name Change</button>
+        </div>
+    </div>
+
+    <script>
+function changeName()
+{
+    var newName;
+
+    newName = prompt("Enter New Name");
+
+    if(newName != "")
+    {
+        document.getElementById("name").innerHTML = "Name : " + newName;
+    }
+}
+</script>
+    
+</body>
+</html>
